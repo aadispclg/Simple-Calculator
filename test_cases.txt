@@ -1,0 +1,42 @@
+
+SIMPLE CALCULATOR - TEST CASES
+
+Test Case 1: Addition
+Input: 10 20
+Choice: 1
+Expected Output: 30.00
+Status: Pass
+
+Test Case 2: Subtraction
+Input: 30 10
+Choice: 2
+Expected Output: 20.00
+Status: Pass
+
+Test Case 3: Multiplication
+Input: 5 4
+Choice: 3
+Expected Output: 20.00
+Status: Pass
+
+Test Case 4: Division
+Input: 20 5
+Choice: 4
+Expected Output: 4.00
+Status: Pass
+
+Test Case 5: Division by Zero
+Input: 10 0
+Choice: 4
+Expected Output: Division by zero error message
+Status: Pass
+
+Test Case 6: Invalid Choice
+Choice: 8
+Expected Output: Invalid choice message
+Status: Pass
+
+Test Case 7: Exit
+Choice: 5
+Expected Output: Thank you for using the calculator!
+Status: Pass
