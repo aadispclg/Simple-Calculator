@@ -40,7 +40,7 @@ int main() {
         switch (choice) {
             case 1:
                 result = num1 + num2;
-                printf("Result: %.2lf\n", result);
+                printf("Addition Result: %.2lf\n", result);
                 break;
 
             case 2:
